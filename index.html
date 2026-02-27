@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afet Destek | Koordinasyon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="offline-banner" class="hidden">
+        ⚠️ Şu an çevrimdışısınız. Kayıtlı veriler gösteriliyor.
+    </div>
+
+    <header>
+        <h1>Afet Koordinasyon Merkezi</h1>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="İhtiyaç veya konum ara... (Örn: Düzce, Çadır)">
+        </div>
+        <button class="hamburger">☰</button>
+        <div id="filter-buttons" class="container">
+            <button class="filter-btn active" data-cat="all">Hepsi</button>
+            <button class="filter-btn" data-cat="gida">Gıda</button>
+            <button class="filter-btn" data-cat="saglik">Sağlık</button>
+            <button class="filter-btn" data-cat="barinma">Barınma</button>
+            <button class="filter-btn" data-cat="lojistik">Lojistik</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="ads-grid">
+        </div>
+    </main>
+
+    <section id="my-tasks" class="container">
+        <h2>Üstlendiğim Görevler</h2>
+        <div id="task-list"></div>
+    </section>
+
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
